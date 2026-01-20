@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  color: #000;
+  transition: 0.4s;
+}
+
+body.dark {
+  background: #121212;
+  color: #ffffff;
+}
+
+.container {
+  text-align: center;
+  height: 260px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.mode-text {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.toggle {
+  width: 240px;
+  height: 110px;
+  background: #ccc;
+  border-radius: 70px;
+  cursor: pointer;
+  position: relative;
+  transition: 0.3s;
+  margin: 0 auto;
+}
+
+.circle {
+  width: 100px;
+  height: 100px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  transition: 0.3s;
+}
+
+.toggle.active {
+  background: #4caf50;
+}
+
+.toggle.toggle.active .circle {
+  left: 135px;
+}
